@@ -5,6 +5,7 @@ import { seoSchema } from "./seo";
 import { projectSchema } from "./project";
 import { stlTableBlock } from "./stlTableBlock";
 import { contactSubmissionSchema } from "./contactSubmission";
+import { surveyResponseSchema } from "./surveyResponse";
 
 export const schemaTypes = [
   postSchema,
@@ -14,6 +15,7 @@ export const schemaTypes = [
   projectSchema,
   stlTableBlock,
   contactSubmissionSchema,
+  surveyResponseSchema,
 ];
 
-export { postSchema, categorySchema, authorSchema, seoSchema, projectSchema, stlTableBlock, contactSubmissionSchema };
+export { postSchema, categorySchema, authorSchema, seoSchema, projectSchema, stlTableBlock, contactSubmissionSchema, surveyResponseSchema };
